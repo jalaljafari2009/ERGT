@@ -1,0 +1,154 @@
+{
+  "train": {
+    "pronoun": [
+      "{A} set aside a window seat for {p} {r} {B}.",
+      "On Tuesday {A} brought {p} {r} {B} a basket of figs.",
+      "{A} drew a street map for {p} {r} {B} in blue ink.",
+      "At the pier {A} waved to {p} {r} {B}.",
+      "{A} and {p} {r} {B} took turns reading aloud.",
+      "{A} borrowed a silver bell from {p} {r} {B}.",
+      "Before lunch {A} helped {p} {r} {B} mend a kite.",
+      "{A} sent a postcard to {p} {r} {B} from the coast.",
+      "{A} taught {p} {r} {B} a simple card game.",
+      "Last spring {A} planted mint with {p} {r} {B}.",
+      "{A} found a green scarf for {p} {r} {B} at the market.",
+      "{A} invited {p} {r} {B} to a chess match."
+    ],
+    "possessive": [
+      "{A}'s {r}, {B}, won the spelling contest.",
+      "{A}'s {r}, {B}, repairs clocks for a living.",
+      "After breakfast {A}'s {r}, {B}, opened the shop.",
+      "A letter from {A}'s {r}, {B}, arrived yesterday.",
+      "Everyone cheered when {A}'s {r}, {B}, crossed the finish line.",
+      "The old camera belongs to {A}'s {r}, {B}.",
+      "Did you meet {A}'s {r}, {B}, at the exhibition?",
+      "We saved the first slice for {A}'s {r}, {B}.",
+      "The guide asked {A}'s {r}, {B}, to lead the way.",
+      "One of the musicians was {A}'s {r}, {B}.",
+      "Our bus driver recognized {A}'s {r}, {B}, immediately.",
+      "On the wall hung a portrait of {A}'s {r}, {B}."
+    ],
+    "named": [
+      "{A} has {art} {r} named {B} who studies birds.",
+      "{A} has {art} {r} called {B} with a talent for chess.",
+      "As it happens, {A} has {art} {r} named {B}.",
+      "{A} has {art} {r} called {B} who can fix almost anything.",
+      "Did you know that {A} has {art} {r} named {B}?",
+      "{A} has {art} {r} named {B} and a house full of pets.",
+      "We learned that {A} has {art} {r} called {B}.",
+      "{A} has {art} {r} named {B} whose dog knows twelve tricks.",
+      "The family album shows that {A} has {art} {r} called {B}.",
+      "{A} has {art} {r} named {B} with a remarkable memory.",
+      "Luckily for the team, {A} has {art} {r} called {B} who plays drums.",
+      "{A} has {art} {r} named {B} who never misses a game."
+    ],
+    "copula": [
+      "{B} is the {r} of {A}.",
+      "The violinist, {B}, is the {r} of {A}.",
+      "{B} is the {r} of {A} and runs a small cafe.",
+      "As the neighbors know, {B} is the {r} of {A}.",
+      "{B}, who collects shells, is the {r} of {A}.",
+      "We discovered that {B} is the {r} of {A} during the reunion.",
+      "{B} is the {r} of {A}, according to the family tree.",
+      "Our new coach {B} is the {r} of {A}.",
+      "{B} is the {r} of {A} as well as a skilled potter.",
+      "The program explains that {B} is the {r} of {A}.",
+      "{B}, now back from sea, is the {r} of {A}.",
+      "Only yesterday did I learn that {B} is the {r} of {A}."
+    ],
+    "apposition": [
+      "{B}, {A}'s {r}, sent us a recipe.",
+      "{B}, {A}'s {r}, keeps bees on a rooftop.",
+      "{B}, {A}'s {r}, offered to carry the boxes.",
+      "{B}, {A}'s {r}, was first in line for tickets.",
+      "{B}, {A}'s {r}, has never traveled by plane.",
+      "{B}, {A}'s {r}, designed the school flag.",
+      "{B}, {A}'s {r}, can tell time by the sun.",
+      "{B}, {A}'s {r}, laughed at the last joke.",
+      "{B}, {A}'s {r}, turned the shed into a workshop.",
+      "{B}, {A}'s {r}, prefers tea without sugar.",
+      "{B}, {A}'s {r}, is learning to sign.",
+      "{B}, {A}'s {r}, brought a telescope to the picnic."
+    ],
+    "delayed": [
+      "{A} gave {p} {r}, a keen sailor named {B}, a compass.",
+      "{A} heard from {p} {r}, a talented baker called {B}, last night.",
+      "{A} thanked {p} {r}, a local artist named {B}, for the sketch.",
+      "{A} followed {p} {r}, an experienced guide called {B}, up the trail.",
+      "{A} lent a bicycle to {p} {r}, a student named {B}.",
+      "{A} sat next to {p} {r}, a retired pilot called {B}, at dinner.",
+      "{A} relied on {p} {r}, a patient teacher named {B}, for advice.",
+      "{A} often sings with {p} {r}, a choir member called {B}."
+    ]
+  },
+  "validation": {
+    "pronoun": [
+      "Behind the library {A} met {p} {r} {B} for tea.",
+      "{A} promised {p} {r} {B} a ride home.",
+      "A sudden shower caught {A} and {p} {r} {B} on the bridge.",
+      "{A} packed two red apples for {p} {r} {B}."
+    ],
+    "possessive": [
+      "{A}'s {r}, {B}, found a lost kitten.",
+      "We spoke to {A}'s {r}, {B}, about the parade."
+    ],
+    "named": [
+      "{A} has {art} {r} called {B} who likes puzzles.",
+      "It turns out that {A} has {art} {r} named {B}."
+    ],
+    "copula": [
+      "{B}, our guest, is the {r} of {A}.",
+      "The librarian confirmed that {B} is the {r} of {A}."
+    ],
+    "apposition": [
+      "{B}, {A}'s {r}, missed the ferry."
+    ],
+    "delayed": [
+      "{A} went fishing with {p} {r}, a neighbor of mine named {B}."
+    ]
+  },
+  "test_a": {
+    "pronoun": [
+      "A round of applause welcomed {A} and {p} {r} {B}.",
+      "During the eclipse {A} stood beside {p} {r} {B}."
+    ],
+    "possessive": [
+      "A telegram reached {A}'s {r}, {B}, before sunrise.",
+      "{A}'s {r}, {B}, took apart the broken radio."
+    ],
+    "named": [
+      "{A} has {art} {r} called {B} who sketches castles.",
+      "Friends mentioned that {A} has {art} {r} named {B}."
+    ],
+    "copula": [
+      "{B}, a volunteer, is the {r} of {A}.",
+      "The invitation notes that {B} is the {r} of {A}."
+    ],
+    "apposition": [
+      "{B}, {A}'s {r}, rescued the stranded dog.",
+      "{B}, {A}'s {r}, traded stamps for marbles."
+    ],
+    "delayed": [
+      "{A} danced with {p} {r}, a jazz fan named {B}.",
+      "{A} trusted {p} {r}, a mountain climber called {B}, with the ropes."
+    ]
+  },
+  "test_b": {
+    "relative_first": [
+      "The {r} of {A} is {B}, who grows yellow roses.",
+      "The {r} of {A} is {B}, who rang the harbor bell.",
+      "The {r} of {A} is {B}, who is working the night shift.",
+      "The {r} of {A} is {B}, who signed the petition.",
+      "The {r} of {A} is {B}, who knows the shortcut.",
+      "The {r} of {A} is {B}, who ordered a bowl of noodles."
+    ],
+    "relation_last": [
+      "{A} introduced {B} as {p} {r} at the banquet.",
+      "{A} proudly described {B} as {p} {r}.",
+      "In the guest book {A} listed {B} as {p} {r}.",
+      "{A} identified {B} as {p} {r} in the photograph.",
+      "At registration, {A} presented {B} as {p} {r}.",
+      "{A} presented {B} as {p} {r} to the assembled guests."
+    ]
+  }
+}

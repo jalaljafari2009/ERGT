@@ -1,0 +1,158 @@
+[
+  {
+    "first": "SO",
+    "second": "child",
+    "result": "child",
+    "training_steps": 1030
+  },
+  {
+    "first": "SO",
+    "second": "grand",
+    "result": "grand",
+    "training_steps": 660
+  },
+  {
+    "first": "SO",
+    "second": "in-law",
+    "result": "in-law",
+    "training_steps": 30
+  },
+  {
+    "first": "SO",
+    "second": "inv-child",
+    "result": "inv-in-law",
+    "training_steps": 497
+  },
+  {
+    "first": "child",
+    "second": "SO",
+    "result": "in-law",
+    "training_steps": 377
+  },
+  {
+    "first": "child",
+    "second": "child",
+    "result": "grand",
+    "training_steps": 413
+  },
+  {
+    "first": "child",
+    "second": "inv-child",
+    "result": "SO",
+    "training_steps": 1557
+  },
+  {
+    "first": "child",
+    "second": "sibling",
+    "result": "child",
+    "training_steps": 1588
+  },
+  {
+    "first": "child",
+    "second": "un",
+    "result": "grand",
+    "training_steps": 816
+  },
+  {
+    "first": "grand",
+    "second": "sibling",
+    "result": "grand",
+    "training_steps": 1010
+  },
+  {
+    "first": "in-law",
+    "second": "child",
+    "result": "grand",
+    "training_steps": 69
+  },
+  {
+    "first": "in-law",
+    "second": "inv-in-law",
+    "result": "SO",
+    "training_steps": 9
+  },
+  {
+    "first": "inv-child",
+    "second": "SO",
+    "result": "inv-child",
+    "training_steps": 1133
+  },
+  {
+    "first": "inv-child",
+    "second": "child",
+    "result": "sibling",
+    "training_steps": 2466
+  },
+  {
+    "first": "inv-child",
+    "second": "inv-child",
+    "result": "inv-grand",
+    "training_steps": 470
+  },
+  {
+    "first": "inv-child",
+    "second": "inv-in-law",
+    "result": "inv-grand",
+    "training_steps": 152
+  },
+  {
+    "first": "inv-child",
+    "second": "sibling",
+    "result": "inv-un",
+    "training_steps": 503
+  },
+  {
+    "first": "inv-grand",
+    "second": "SO",
+    "result": "inv-grand",
+    "training_steps": 650
+  },
+  {
+    "first": "inv-in-law",
+    "second": "SO",
+    "result": "inv-in-law",
+    "training_steps": 44
+  },
+  {
+    "first": "inv-un",
+    "second": "inv-child",
+    "result": "inv-grand",
+    "training_steps": 729
+  },
+  {
+    "first": "sibling",
+    "second": "child",
+    "result": "un",
+    "training_steps": 470
+  },
+  {
+    "first": "sibling",
+    "second": "inv-child",
+    "result": "inv-child",
+    "training_steps": 1781
+  },
+  {
+    "first": "sibling",
+    "second": "inv-grand",
+    "result": "inv-grand",
+    "training_steps": 1324
+  },
+  {
+    "first": "sibling",
+    "second": "inv-un",
+    "result": "inv-un",
+    "training_steps": 752
+  },
+  {
+    "first": "sibling",
+    "second": "sibling",
+    "result": "sibling",
+    "training_steps": 976
+  },
+  {
+    "first": "un",
+    "second": "sibling",
+    "result": "un",
+    "training_steps": 534
+  }
+]

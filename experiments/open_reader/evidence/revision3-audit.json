@@ -1,0 +1,200 @@
+{
+  "cpu_tiny": {
+    "checkpoint_sha256": "fd8c4b8f3ee7032dd45d3865ea4fa21da9bc9e5e745f4e44ab4fcd51308008a8",
+    "device": "cpu",
+    "gradient_accumulation": 1,
+    "parameters": 5127215,
+    "python": "3.14.11",
+    "recipe": {
+      "batch": 4,
+      "lr": 0.0025,
+      "steps": 20
+    },
+    "seed": 21101,
+    "splits": {
+      "dev_t1": {
+        "correct_behavior": 0,
+        "status": {
+          "no_path": 9
+        },
+        "total": 9
+      },
+      "dev_t4": {
+        "correct_behavior": 6,
+        "status": {
+          "no_path": 6
+        },
+        "total": 6
+      },
+      "validation": {
+        "correct_behavior": 0,
+        "status": {
+          "no_path": 40
+        },
+        "total": 40
+      }
+    },
+    "timing": {
+      "elapsed": 101.36957909492776,
+      "marks": {
+        " parameters,": 21.206306667998433,
+        "] dev_t1: ": 97.14325843099505,
+        "] dev_t4: ": 97.591529650148,
+        "] validation: ": 96.64331248798408,
+        "step 10/20 ": 45.13315854407847,
+        "step 20/20 ": 88.61953488504514
+      },
+      "samples": 0
+    },
+    "torch": "2.16.0+cpu"
+  },
+  "frame_counts": {
+    "test_a": {
+      "apposition": 2,
+      "copula": 2,
+      "delayed": 2,
+      "named": 2,
+      "possessive": 2,
+      "pronoun": 2
+    },
+    "test_b": {
+      "relation_last": 6,
+      "relative_first": 6
+    },
+    "train": {
+      "apposition": 12,
+      "copula": 12,
+      "delayed": 8,
+      "named": 12,
+      "possessive": 12,
+      "pronoun": 12
+    },
+    "validation": {
+      "apposition": 1,
+      "copula": 2,
+      "delayed": 1,
+      "named": 2,
+      "possessive": 2,
+      "pronoun": 4
+    }
+  },
+  "masked_sentence_overlap": 0,
+  "train": {
+    "distinct_name_masked_sentences": 1368,
+    "lengths": {
+      "2": 3334,
+      "3": 3334,
+      "4": 3334
+    },
+    "names": 238,
+    "targets": {
+      "aunt": 444,
+      "brother": 360,
+      "daughter": 424,
+      "daughter-in-law": 155,
+      "father": 518,
+      "father-in-law": 164,
+      "granddaughter": 1126,
+      "grandfather": 1240,
+      "grandmother": 1244,
+      "grandson": 1171,
+      "husband": 221,
+      "mother": 478,
+      "mother-in-law": 172,
+      "nephew": 328,
+      "niece": 350,
+      "sister": 362,
+      "son": 438,
+      "son-in-law": 144,
+      "uncle": 436,
+      "wife": 227
+    },
+    "two_sided": {
+      "2": 334,
+      "3": 334,
+      "4": 334
+    },
+    "two_sided_examples": {
+      "2": {
+        "edge_types": "['brother', 'uncle']",
+        "id": "train-2-0000",
+        "query": "('Kevin', 'Thomas')",
+        "story": "[Kevin] often sings with his brother, a choir member called [Patrick]. Only yesterday did I learn that [Patrick] is the nephew of [Thomas].",
+        "target_text": "uncle"
+      },
+      "3": {
+        "edge_types": "['daughter', 'father', 'daughter']",
+        "id": "train-3-0000",
+        "query": "('Angela', 'Amira')",
+        "story": "[Ada] followed her mother, an experienced guide called [Angela], up the trail. We learned that [Ada] has a father called [Hugo]. [Hugo] has a daughter named [Amira] with a remarkable memory.",
+        "target_text": "daughter"
+      },
+      "4": {
+        "edge_types": "['father', 'wife', 'daughter', 'daughter']",
+        "id": "train-4-0000",
+        "query": "('Bonnie', 'Mina')",
+        "story": "Luckily for the team, [Cedric] has a daughter called [Bonnie] who plays drums. One of the musicians was [Cedric]'s wife, [Farah]. [Farah] found a green scarf for her daughter [Rose] at the market. Our new coach [Rose] is the mother of [Mina].",
+        "target_text": "niece"
+      }
+    }
+  },
+  "validation": {
+    "distinct_name_masked_sentences": 261,
+    "lengths": {
+      "2": 200,
+      "3": 200,
+      "4": 200
+    },
+    "names": 238,
+    "targets": {
+      "aunt": 31,
+      "brother": 22,
+      "daughter": 28,
+      "daughter-in-law": 9,
+      "father": 24,
+      "father-in-law": 18,
+      "granddaughter": 69,
+      "grandfather": 67,
+      "grandmother": 79,
+      "grandson": 68,
+      "husband": 15,
+      "mother": 27,
+      "mother-in-law": 11,
+      "nephew": 25,
+      "niece": 27,
+      "sister": 15,
+      "son": 24,
+      "son-in-law": 9,
+      "uncle": 23,
+      "wife": 9
+    },
+    "two_sided": {
+      "2": 20,
+      "3": 20,
+      "4": 20
+    },
+    "two_sided_examples": {
+      "2": {
+        "edge_types": "['wife', 'father']",
+        "id": "validation-2-0000",
+        "query": "('Louis', 'Harry')",
+        "story": "[Louis], [Hana]'s husband, missed the ferry. [Harry] went fishing with his daughter, a neighbor of mine named [Hana].",
+        "target_text": "father-in-law"
+      },
+      "3": {
+        "edge_types": "['husband', 'sister', 'father']",
+        "id": "validation-3-0000",
+        "query": "('Karen', 'Tobias')",
+        "story": "[Andre] went fishing with his wife, a neighbor of mine named [Karen]. [Gloria] went fishing with her brother, a neighbor of mine named [Andre]. It turns out that [Gloria] has a father named [Tobias].",
+        "target_text": "father-in-law"
+      },
+      "4": {
+        "edge_types": "['husband', 'son', 'daughter', 'brother']",
+        "id": "validation-4-0000",
+        "query": "('Joy', 'Victor')",
+        "story": "[Joy], our guest, is the wife of [Xavier]. [Xavier], [Jonah]'s father, missed the ferry. A sudden shower caught [Valerie] and her father [Jonah] on the bridge. Behind the library [Victor] met his sister [Valerie] for tea.",
+        "target_text": "grandson"
+      }
+    }
+  }
+}

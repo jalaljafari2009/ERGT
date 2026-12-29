@@ -1,0 +1,44 @@
+{
+  "upstream": "2521e53d143b6b25aabc5fa017c09344e0c857ac",
+  "family_seed": 42000,
+  "train": {
+    "seed": 42101,
+    "per_length": 3334
+  },
+  "validation": {
+    "seed": 42203,
+    "per_length": 200
+  },
+  "lengths": [
+    2,
+    3,
+    4
+  ],
+  "glove_archive_sha256": "6471382cdd837544bf3ac72497a38715e845897d265b2b424b4761832009c837",
+  "tiny": {
+    "model": "ergt_identity",
+    "seed": 21101,
+    "steps": 20
+  },
+  "pending_full": {
+    "seeds": [
+      21101,
+      22307,
+      23509,
+      24733
+    ],
+    "steps": 16000
+  },
+  "panels": {
+    "A": {
+      "pool": "test_a",
+      "seed": 41001
+    },
+    "B": {
+      "pool": "test_b",
+      "seed": 41001,
+      "primary": true
+    }
+  },
+  "two_sided_stride": 10
+}

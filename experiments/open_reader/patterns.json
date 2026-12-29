@@ -1,0 +1,242 @@
+{
+  "aunt|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 269,
+    "validation": 12
+  },
+  "aunt|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 264,
+    "validation": 12
+  },
+  "brother|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1842,
+    "validation": 12
+  },
+  "brother|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1765,
+    "validation": 12
+  },
+  "daughter|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1913,
+    "validation": 12
+  },
+  "daughter|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1866,
+    "validation": 12
+  },
+  "father|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1867,
+    "validation": 12
+  },
+  "father|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1950,
+    "validation": 12
+  },
+  "granddaughter|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 263,
+    "validation": 12
+  },
+  "granddaughter|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 265,
+    "validation": 12
+  },
+  "grandfather|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 265,
+    "validation": 12
+  },
+  "grandfather|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 268,
+    "validation": 12
+  },
+  "grandmother|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 263,
+    "validation": 12
+  },
+  "grandmother|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 270,
+    "validation": 12
+  },
+  "grandson|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 270,
+    "validation": 12
+  },
+  "grandson|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 268,
+    "validation": 12
+  },
+  "husband|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1643,
+    "validation": 12
+  },
+  "mother|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1914,
+    "validation": 12
+  },
+  "mother|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1903,
+    "validation": 12
+  },
+  "nephew|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 265,
+    "validation": 12
+  },
+  "nephew|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 277,
+    "validation": 12
+  },
+  "niece|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 269,
+    "validation": 12
+  },
+  "niece|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 255,
+    "validation": 12
+  },
+  "sister|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1746,
+    "validation": 12
+  },
+  "sister|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1841,
+    "validation": 12
+  },
+  "son|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1903,
+    "validation": 12
+  },
+  "son|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1949,
+    "validation": 12
+  },
+  "uncle|female": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 255,
+    "validation": 12
+  },
+  "uncle|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 276,
+    "validation": 12
+  },
+  "wife|male": {
+    "test_a": 12,
+    "test_b": 12,
+    "train": 68,
+    "train_distinct_observed": 68,
+    "train_instances": 1642,
+    "validation": 12
+  }
+}

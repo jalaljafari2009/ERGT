@@ -1,0 +1,9 @@
+22.8534 [ergt_identity/seed 21101] 5127215 parameters, 200 training stories (hops (2, 3, 4)), device cpu
+58.6924 [ergt_identity/seed 21101] step 10/20 physics_loss 0.1868 reading_loss 1.9586 total_loss 1.9773
+108.6484 [ergt_identity/seed 21101] step 20/20 physics_loss 0.0369 reading_loss 1.8433 total_loss 1.8469
+120.2678 [ergt_identity/seed 21101] validation anchors: {"read_relations": 0, "on_kinship_word": 0.0, "word_is_relation": 0.0, "word_same_type": 0.0, "window_has_kinship_word": 0.0, "window_same_type": 0.0, "same_sentence": 0.0, "between_names": 0.0} chance 0.108
+120.2685 [ergt_identity/seed 21101] validation: {"all": {"accuracy": 0.0, "abstain": 40, "wrong": 0, "n": 40}, "hop_2": {"accuracy": 0.0, "abstain": 14, "wrong": 0, "n": 14}, "hop_3": {"accuracy": 0.0, "abstain": 13, "wrong": 0, "n": 13}, "hop_4": {"accuracy": 0.0, "abstain": 13, "wrong": 0, "n": 13}}
+121.1820 [ergt_identity/seed 21101] dev_t1 anchors: {"read_relations": 0, "on_kinship_word": 0.0, "word_is_relation": 0.0, "word_same_type": 0.0, "window_has_kinship_word": 0.0, "window_same_type": 0.0, "same_sentence": 0.0, "between_names": 0.0} chance 0.093
+121.1821 [ergt_identity/seed 21101] dev_t1: {"all": {"accuracy": 0.0, "abstain": 9, "wrong": 0, "n": 9}, "hop_2": {"accuracy": 0.0, "abstain": 3, "wrong": 0, "n": 3}, "hop_3": {"accuracy": 0.0, "abstain": 3, "wrong": 0, "n": 3}, "hop_4": {"accuracy": 0.0, "abstain": 3, "wrong": 0, "n": 3}}
+121.8073 [ergt_identity/seed 21101] dev_t4 anchors: {"read_relations": 0, "on_kinship_word": 0.0, "word_is_relation": 0.0, "word_same_type": 0.0, "window_has_kinship_word": 0.0, "window_same_type": 0.0, "same_sentence": 0.0, "between_names": 0.0} chance 0.096
+121.8081 [ergt_identity/seed 21101] dev_t4: {"all": {"accuracy": 1.0, "abstain": 6, "wrong": -6, "n": 6}, "hop_4": {"accuracy": 1.0, "abstain": 3, "wrong": -3, "n": 3}, "hop_6": {"accuracy": 1.0, "abstain": 3, "wrong": -3, "n": 3}}
